@@ -4,6 +4,7 @@ torch-nn: modulo di utilità per la gestione del train, test e validazione di un
 
 # Importiamo tutte le librerire necessarie
 import torch
+from pathlib import Path
 from torch import nn
 from torch.utils.data import DataLoader
 from sklearn.metrics import precision_score, recall_score, f1_score
@@ -266,6 +267,7 @@ def train_test(model,
     accuracy = []
 
     best_accuracy_val = 0.0
+    Path("models").mkdir(exist_ok=True)
     model_path = "models/best_model.pth"
     
     # dizionario delle liste dei valori delle metriche di test epoca per epoca

@@ -11,3 +11,6 @@ venv/
 target/
 .idea/
 .vscode/
+
+*.csv
+!*/demo/*.csv

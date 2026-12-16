@@ -1,8 +1,9 @@
 numpy
 pandas
-scikit-learn
+scikit-learn>=1.2,<1.9
 torch
 matplotlib
 seaborn
 jupyter
 scipy
+tqdm
